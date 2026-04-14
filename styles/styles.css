@@ -1,0 +1,186 @@
+/* SITE DEFAULTS */
+body {
+  width: 950px;
+  margin: 0 auto;
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.5;
+}
+
+.flex {
+  display: flex;
+}
+
+/* TEXT STYLING */
+h1 {
+  font-size: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.large-text {
+  font-size: 24px;
+}
+
+.fake-button {
+  background-color: #E5AF42;
+  text-align: center;
+  line-height: 3;
+  border: 1px solid black;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+main a:hover,
+footer a:hover {
+  text-decoration: underline;
+}
+
+.fake-button:hover,
+.blue-hover:hover {
+  text-decoration: underline;
+  background-color: #4278e5;
+  color: white;
+  cursor: pointer;
+}
+
+/* HEADER / FOOTER */
+header, footer {
+  background-color: #E5AF42;
+}
+
+header {
+  height: 150px;
+}
+
+header img {
+  width: 100px;
+  height: 100px;
+  margin: 25px;
+}
+
+main {
+  margin: 25px 0;
+}
+
+footer {
+  height: 60px;
+  font-weight: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+/* INDEX PAGE */
+.index .flex {
+  align-items: center;
+}
+
+.index img {
+  width: 300px;
+  margin-left: 25px;
+  margin-bottom: 50px;
+}
+
+.about-us p {
+  margin-bottom: 12px;
+}
+
+.index .fake-button {
+  width: 250px;
+}
+
+.index > .flex:last-child {
+  justify-content: center;
+  gap: 150px;
+}
+
+/* BOOKING PAGE */
+.booking-page {
+  width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 18px;
+}
+
+.day-selector {
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 12px;
+}
+
+.day-selector li {
+  width: 60px;
+  border: 1px solid black;
+  padding: 5px;
+}
+
+.small-button {
+  border: 1px solid black;
+  padding: 5px;
+}
+
+.top-margin {
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+#clear-button {
+  width: 200px;
+  margin: 0 auto;
+}
+
+.clicked {
+  background-color: #E5AF42;
+}
+
+/* CONTACT PAGE */
+.contact {
+  height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact .flex {
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.contact label {
+  width: 150px;
+  text-align: right;
+  margin-right: 24px;
+}
+
+.contact input,
+.contact textarea,
+.contact button {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 24px;
+  font-size: 16px;
+  border: 1px solid black;
+}
+
+.contact textarea {
+  height: 150px;
+}
+
+.contact button {
+  width: 300px;
+  align-self: center;
+}
